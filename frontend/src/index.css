@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root {
+  --g5s-navy: #153657;
+  --g5s-teal: #479d94;
+  --g5s-orange: #DD6718;
+  --g5s-bg: #f8f8f9;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--g5s-bg);
+  color: var(--g5s-navy);
+}

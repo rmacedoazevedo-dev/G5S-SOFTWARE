@@ -1,0 +1,73 @@
+name: Build Windows Executable (G5S-SOFTWARE.exe)
+
+on:
+  push:
+    branches: ["main", "master"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-windows-exe:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Build React Frontend
+        working-directory: frontend
+        run: |
+          npm ci || npm install
+          npm run build
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies & PyInstaller
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r backend/requirements.txt pyinstaller
+
+      - name: Run Backend Tests
+        working-directory: backend
+        run: pytest -v
+
+      - name: Build G5S-SOFTWARE.exe with PyInstaller
+        shell: pwsh
+        run: |
+          pyinstaller `
+            --noconfirm `
+            --clean `
+            --onefile `
+            --name "G5S-SOFTWARE" `
+            --paths "backend" `
+            --add-data "frontend\dist;frontend_dist" `
+            --add-data "backend\app\data;app\data" `
+            --collect-all "docx" `
+            --collect-all "openpyxl" `
+            --hidden-import "uvicorn.logging" `
+            --hidden-import "uvicorn.loops" `
+            --hidden-import "uvicorn.loops.auto" `
+            --hidden-import "uvicorn.protocols" `
+            --hidden-import "uvicorn.protocols.http" `
+            --hidden-import "uvicorn.protocols.http.auto" `
+            --hidden-import "uvicorn.protocols.websockets" `
+            --hidden-import "uvicorn.protocols.websockets.auto" `
+            --hidden-import "uvicorn.lifespan" `
+            --hidden-import "uvicorn.lifespan.on" `
+            backend\g5s_launcher.py
+
+      - name: Upload G5S-SOFTWARE.exe Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: G5S-SOFTWARE-Windows-exe
+          path: dist/G5S-SOFTWARE.exe
+          retention-days: 30

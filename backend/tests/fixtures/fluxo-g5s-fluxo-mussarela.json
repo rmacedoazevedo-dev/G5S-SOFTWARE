@@ -1,0 +1,1213 @@
+{
+  "schemaVersion": "1.0",
+  "estabelecimento": {
+    "razaoSocial": "LATICÍNIOS MINAS COLONIAL LTDA",
+    "cnpj": "",
+    "classificacao": "",
+    "capacidadeDiariaLitros": 0,
+    "responsavelTecnico": "MAIARA POMUCENA PEREIRA"
+  },
+  "produtos": [
+    {
+      "id": "prod-g5s-fluxo-mussarela",
+      "nome": "G5S-FLUXO MUSSARELA",
+      "linha": "G5S-FLUXO MUSSARELA"
+    }
+  ],
+  "equipamentos": [
+    {
+      "id": "eq-01",
+      "tag": "R1",
+      "nome": "Queijomatic 01",
+      "setor": "SETOR DE PRODUÇÃO DE QUEIJOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-02",
+      "tag": "R3",
+      "nome": "Drenoprensa 01",
+      "setor": "SETOR DE PRODUÇÃO DE QUEIJOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-03",
+      "tag": "R4",
+      "nome": "Mesa Inox - 1.84m (colocar capacidade) 2",
+      "setor": "SETOR DE PRODUÇÃO DE QUEIJOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-04",
+      "tag": "R13",
+      "nome": "Filadeira monobloco 1 - Filadeira monobloco 2",
+      "setor": "SETOR DE PRODUÇÃO DE QUEIJOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-05",
+      "tag": "R7",
+      "nome": "Tanque de utensílios",
+      "setor": "SETOR DE PRODUÇÃO DE QUEIJOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-06",
+      "tag": "R6",
+      "nome": "Tanque de água gelada",
+      "setor": "SETOR DE PRODUÇÃO DE QUEIJOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-07",
+      "tag": "R6",
+      "nome": "Tanque de água gelada",
+      "setor": "SETOR DE PRODUÇÃO DE QUEIJOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-08",
+      "tag": "G2",
+      "nome": "Tanques Variados - Tanque de Salga",
+      "setor": "CÂMARA FRIA DE SALGA",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-09",
+      "tag": "G2",
+      "nome": "Tanques Variados - Tanque de Salga",
+      "setor": "CÂMARA FRIA DE SALGA",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-10",
+      "tag": "G2",
+      "nome": "Tanques Variados - Tanque de Salga",
+      "setor": "CÂMARA FRIA DE SALGA",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-11",
+      "tag": "G2",
+      "nome": "Tanques Variados - Tanque de Salga",
+      "setor": "CÂMARA FRIA DE SALGA",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-12",
+      "tag": "G2",
+      "nome": "Tanques Variados - Tanque de Salga",
+      "setor": "CÂMARA FRIA DE SALGA",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-13",
+      "tag": "G2",
+      "nome": "Tanques Variados - Tanque de Salga",
+      "setor": "CÂMARA FRIA DE SALGA",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-14",
+      "tag": "G2",
+      "nome": "Tanques Variados - Tanque de Salga",
+      "setor": "CÂMARA FRIA DE SALGA",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-15",
+      "tag": "G2",
+      "nome": "Tanques Variados - Tanque de Salga",
+      "setor": "CÂMARA FRIA DE SALGA",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-16",
+      "tag": "G2",
+      "nome": "Tanques Variados - Tanque de Salga",
+      "setor": "CÂMARA FRIA DE SALGA",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-17",
+      "tag": "G2",
+      "nome": "Tanques Variados - Tanque de Salga",
+      "setor": "CÂMARA FRIA DE SALGA",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-18",
+      "tag": "G2",
+      "nome": "Tanques Variados - Tanque de Salga",
+      "setor": "CÂMARA FRIA DE SALGA",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-19",
+      "tag": "G2",
+      "nome": "Tanques Variados - Tanque de Salga",
+      "setor": "CÂMARA FRIA DE SALGA",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-20",
+      "tag": "S2",
+      "nome": "Tanques Variados - Tanque de escorrimento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-21",
+      "tag": "S2",
+      "nome": "Tanques Variados - Tanque de escorrimento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-22",
+      "tag": "S2",
+      "nome": "Tanques Variados - Tanque de escorrimento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-23",
+      "tag": "S2",
+      "nome": "Tanques Variados - Tanque de escorrimento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-24",
+      "tag": "S2",
+      "nome": "Tanques Variados - Tanque de escorrimento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-25",
+      "tag": "S2",
+      "nome": "Tanques Variados - Tanque de escorrimento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-26",
+      "tag": "S2",
+      "nome": "Tanques Variados - Tanque de escorrimento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-27",
+      "tag": "S2",
+      "nome": "Tanques Variados - Tanque de escorrimento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-28",
+      "tag": "S2",
+      "nome": "Tanques Variados - Tanque de escorrimento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-29",
+      "tag": "S2",
+      "nome": "Tanques Variados - Tanque de escorrimento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-30",
+      "tag": "S2",
+      "nome": "Tanques Variados - Tanque de escorrimento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-31",
+      "tag": "S2",
+      "nome": "Tanques Variados - Tanque de escorrimento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-32",
+      "tag": "K1",
+      "nome": "Mesa Inox - 1.84m (colocar capacidade) 2",
+      "setor": "EMBALAGEM PRIMÁRIA (QUEIJOS)",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-33",
+      "tag": "S1",
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-34",
+      "tag": "S1",
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-35",
+      "tag": "S1",
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-36",
+      "tag": "S1",
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-37",
+      "tag": "S1",
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-38",
+      "tag": "S1",
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-39",
+      "tag": "S1",
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-40",
+      "tag": "S1",
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-41",
+      "tag": "S1",
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-42",
+      "tag": "S1",
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-43",
+      "tag": "S1",
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-44",
+      "tag": "S1",
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-45",
+      "tag": "S1",
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-46",
+      "tag": "S1",
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-47",
+      "tag": "K1",
+      "nome": "Mesa Inox - 1.84m (colocar capacidade) 2",
+      "setor": "EMBALAGEM PRIMÁRIA (QUEIJOS)",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-48",
+      "tag": "K1",
+      "nome": "Mesa Inox - 1.84m (colocar capacidade) 2",
+      "setor": "EMBALAGEM PRIMÁRIA (QUEIJOS)",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-49",
+      "tag": "M3",
+      "nome": "Mesa Inox - 1.84m (colocar capacidade) 2",
+      "setor": "EMBALAGEM SECUNDÁRIA / EXPEDIÇÃO",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-50",
+      "tag": "M5",
+      "nome": "Esteira com detector de metais - 1.84m (colocar capacidade)",
+      "setor": "EMBALAGEM SECUNDÁRIA / EXPEDIÇÃO",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-51",
+      "tag": "M4",
+      "nome": "Fechadora de caixa de papelão",
+      "setor": "EMBALAGEM SECUNDÁRIA / EXPEDIÇÃO",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    },
+    {
+      "id": "eq-52",
+      "tag": "M1",
+      "nome": "EMPILHADEIRA_G5S - Empilhadeira GEX16",
+      "setor": "EMBALAGEM SECUNDÁRIA / EXPEDIÇÃO",
+      "capacidade": "",
+      "material": "",
+      "parametros": ""
+    }
+  ],
+  "etapas": [
+    {
+      "id": "et-01",
+      "ordem": 1,
+      "nome": "Queijomatic 01",
+      "setor": "SETOR DE PRODUÇÃO DE QUEIJOS",
+      "equipamentoIds": ["eq-01"],
+      "descricao": ""
+    },
+    {
+      "id": "et-02",
+      "ordem": 2,
+      "nome": "Drenoprensa 01",
+      "setor": "SETOR DE PRODUÇÃO DE QUEIJOS",
+      "equipamentoIds": ["eq-02"],
+      "descricao": ""
+    },
+    {
+      "id": "et-03",
+      "ordem": 3,
+      "nome": "Mesa Inox - 1.84m (colocar capacidade) 2",
+      "setor": "SETOR DE PRODUÇÃO DE QUEIJOS",
+      "equipamentoIds": ["eq-03"],
+      "descricao": ""
+    },
+    {
+      "id": "et-04",
+      "ordem": 4,
+      "nome": "Filadeira monobloco 1 - Filadeira monobloco 2",
+      "setor": "SETOR DE PRODUÇÃO DE QUEIJOS",
+      "equipamentoIds": ["eq-04"],
+      "descricao": ""
+    },
+    {
+      "id": "et-05",
+      "ordem": 5,
+      "nome": "Tanque de utensílios",
+      "setor": "SETOR DE PRODUÇÃO DE QUEIJOS",
+      "equipamentoIds": ["eq-05"],
+      "descricao": ""
+    },
+    {
+      "id": "et-06",
+      "ordem": 6,
+      "nome": "Tanque de água gelada",
+      "setor": "SETOR DE PRODUÇÃO DE QUEIJOS",
+      "equipamentoIds": ["eq-06"],
+      "descricao": ""
+    },
+    {
+      "id": "et-07",
+      "ordem": 7,
+      "nome": "Tanque de água gelada",
+      "setor": "SETOR DE PRODUÇÃO DE QUEIJOS",
+      "equipamentoIds": ["eq-07"],
+      "descricao": ""
+    },
+    {
+      "id": "et-08",
+      "ordem": 8,
+      "nome": "Tanques Variados - Tanque de Salga",
+      "setor": "CÂMARA FRIA DE SALGA",
+      "equipamentoIds": ["eq-08"],
+      "descricao": ""
+    },
+    {
+      "id": "et-09",
+      "ordem": 9,
+      "nome": "Tanques Variados - Tanque de Salga",
+      "setor": "CÂMARA FRIA DE SALGA",
+      "equipamentoIds": ["eq-09"],
+      "descricao": ""
+    },
+    {
+      "id": "et-10",
+      "ordem": 10,
+      "nome": "Tanques Variados - Tanque de Salga",
+      "setor": "CÂMARA FRIA DE SALGA",
+      "equipamentoIds": ["eq-10"],
+      "descricao": ""
+    },
+    {
+      "id": "et-11",
+      "ordem": 11,
+      "nome": "Tanques Variados - Tanque de Salga",
+      "setor": "CÂMARA FRIA DE SALGA",
+      "equipamentoIds": ["eq-11"],
+      "descricao": ""
+    },
+    {
+      "id": "et-12",
+      "ordem": 12,
+      "nome": "Tanques Variados - Tanque de Salga",
+      "setor": "CÂMARA FRIA DE SALGA",
+      "equipamentoIds": ["eq-12"],
+      "descricao": ""
+    },
+    {
+      "id": "et-13",
+      "ordem": 13,
+      "nome": "Tanques Variados - Tanque de Salga",
+      "setor": "CÂMARA FRIA DE SALGA",
+      "equipamentoIds": ["eq-13"],
+      "descricao": ""
+    },
+    {
+      "id": "et-14",
+      "ordem": 14,
+      "nome": "Tanques Variados - Tanque de Salga",
+      "setor": "CÂMARA FRIA DE SALGA",
+      "equipamentoIds": ["eq-14"],
+      "descricao": ""
+    },
+    {
+      "id": "et-15",
+      "ordem": 15,
+      "nome": "Tanques Variados - Tanque de Salga",
+      "setor": "CÂMARA FRIA DE SALGA",
+      "equipamentoIds": ["eq-15"],
+      "descricao": ""
+    },
+    {
+      "id": "et-16",
+      "ordem": 16,
+      "nome": "Tanques Variados - Tanque de Salga",
+      "setor": "CÂMARA FRIA DE SALGA",
+      "equipamentoIds": ["eq-16"],
+      "descricao": ""
+    },
+    {
+      "id": "et-17",
+      "ordem": 17,
+      "nome": "Tanques Variados - Tanque de Salga",
+      "setor": "CÂMARA FRIA DE SALGA",
+      "equipamentoIds": ["eq-17"],
+      "descricao": ""
+    },
+    {
+      "id": "et-18",
+      "ordem": 18,
+      "nome": "Tanques Variados - Tanque de Salga",
+      "setor": "CÂMARA FRIA DE SALGA",
+      "equipamentoIds": ["eq-18"],
+      "descricao": ""
+    },
+    {
+      "id": "et-19",
+      "ordem": 19,
+      "nome": "Tanques Variados - Tanque de Salga",
+      "setor": "CÂMARA FRIA DE SALGA",
+      "equipamentoIds": ["eq-19"],
+      "descricao": ""
+    },
+    {
+      "id": "et-20",
+      "ordem": 20,
+      "nome": "Tanques Variados - Tanque de escorrimento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-20"],
+      "descricao": ""
+    },
+    {
+      "id": "et-21",
+      "ordem": 21,
+      "nome": "Tanques Variados - Tanque de escorrimento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-21"],
+      "descricao": ""
+    },
+    {
+      "id": "et-22",
+      "ordem": 22,
+      "nome": "Tanques Variados - Tanque de escorrimento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-22"],
+      "descricao": ""
+    },
+    {
+      "id": "et-23",
+      "ordem": 23,
+      "nome": "Tanques Variados - Tanque de escorrimento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-23"],
+      "descricao": ""
+    },
+    {
+      "id": "et-24",
+      "ordem": 24,
+      "nome": "Tanques Variados - Tanque de escorrimento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-24"],
+      "descricao": ""
+    },
+    {
+      "id": "et-25",
+      "ordem": 25,
+      "nome": "Tanques Variados - Tanque de escorrimento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-25"],
+      "descricao": ""
+    },
+    {
+      "id": "et-26",
+      "ordem": 26,
+      "nome": "Tanques Variados - Tanque de escorrimento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-26"],
+      "descricao": ""
+    },
+    {
+      "id": "et-27",
+      "ordem": 27,
+      "nome": "Tanques Variados - Tanque de escorrimento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-27"],
+      "descricao": ""
+    },
+    {
+      "id": "et-28",
+      "ordem": 28,
+      "nome": "Tanques Variados - Tanque de escorrimento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-28"],
+      "descricao": ""
+    },
+    {
+      "id": "et-29",
+      "ordem": 29,
+      "nome": "Tanques Variados - Tanque de escorrimento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-29"],
+      "descricao": ""
+    },
+    {
+      "id": "et-30",
+      "ordem": 30,
+      "nome": "Tanques Variados - Tanque de escorrimento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-30"],
+      "descricao": ""
+    },
+    {
+      "id": "et-31",
+      "ordem": 31,
+      "nome": "Tanques Variados - Tanque de escorrimento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-31"],
+      "descricao": ""
+    },
+    {
+      "id": "et-32",
+      "ordem": 32,
+      "nome": "Mesa Inox - 1.84m (colocar capacidade) 2",
+      "setor": "EMBALAGEM PRIMÁRIA (QUEIJOS)",
+      "equipamentoIds": ["eq-32"],
+      "descricao": ""
+    },
+    {
+      "id": "et-33",
+      "ordem": 33,
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-33"],
+      "descricao": ""
+    },
+    {
+      "id": "et-34",
+      "ordem": 34,
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-34"],
+      "descricao": ""
+    },
+    {
+      "id": "et-35",
+      "ordem": 35,
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-35"],
+      "descricao": ""
+    },
+    {
+      "id": "et-36",
+      "ordem": 36,
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-36"],
+      "descricao": ""
+    },
+    {
+      "id": "et-37",
+      "ordem": 37,
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-37"],
+      "descricao": ""
+    },
+    {
+      "id": "et-38",
+      "ordem": 38,
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-38"],
+      "descricao": ""
+    },
+    {
+      "id": "et-39",
+      "ordem": 39,
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-39"],
+      "descricao": ""
+    },
+    {
+      "id": "et-40",
+      "ordem": 40,
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-40"],
+      "descricao": ""
+    },
+    {
+      "id": "et-41",
+      "ordem": 41,
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-41"],
+      "descricao": ""
+    },
+    {
+      "id": "et-42",
+      "ordem": 42,
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-42"],
+      "descricao": ""
+    },
+    {
+      "id": "et-43",
+      "ordem": 43,
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-43"],
+      "descricao": ""
+    },
+    {
+      "id": "et-44",
+      "ordem": 44,
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-44"],
+      "descricao": ""
+    },
+    {
+      "id": "et-45",
+      "ordem": 45,
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-45"],
+      "descricao": ""
+    },
+    {
+      "id": "et-46",
+      "ordem": 46,
+      "nome": "Tanques Variados - Tanque de resfriamento",
+      "setor": "ÁREA DE ESCORRIMENTO / DEFUMADORES / RESFRIAMENTO DE DEFUMADOS",
+      "equipamentoIds": ["eq-46"],
+      "descricao": ""
+    },
+    {
+      "id": "et-47",
+      "ordem": 47,
+      "nome": "Mesa Inox - 1.84m (colocar capacidade) 2",
+      "setor": "EMBALAGEM PRIMÁRIA (QUEIJOS)",
+      "equipamentoIds": ["eq-47"],
+      "descricao": ""
+    },
+    {
+      "id": "et-48",
+      "ordem": 48,
+      "nome": "Mesa Inox - 1.84m (colocar capacidade) 2",
+      "setor": "EMBALAGEM PRIMÁRIA (QUEIJOS)",
+      "equipamentoIds": ["eq-48"],
+      "descricao": ""
+    },
+    {
+      "id": "et-49",
+      "ordem": 49,
+      "nome": "Mesa Inox - 1.84m (colocar capacidade) 2",
+      "setor": "EMBALAGEM SECUNDÁRIA / EXPEDIÇÃO",
+      "equipamentoIds": ["eq-49"],
+      "descricao": ""
+    },
+    {
+      "id": "et-50",
+      "ordem": 50,
+      "nome": "Esteira com detector de metais - 1.84m (colocar capacidade)",
+      "setor": "EMBALAGEM SECUNDÁRIA / EXPEDIÇÃO",
+      "equipamentoIds": ["eq-50"],
+      "descricao": ""
+    },
+    {
+      "id": "et-51",
+      "ordem": 51,
+      "nome": "Fechadora de caixa de papelão",
+      "setor": "EMBALAGEM SECUNDÁRIA / EXPEDIÇÃO",
+      "equipamentoIds": ["eq-51"],
+      "descricao": ""
+    },
+    {
+      "id": "et-52",
+      "ordem": 52,
+      "nome": "EMPILHADEIRA_G5S - Empilhadeira GEX16",
+      "setor": "EMBALAGEM SECUNDÁRIA / EXPEDIÇÃO",
+      "equipamentoIds": ["eq-52"],
+      "descricao": ""
+    }
+  ],
+  "conexoes": [
+    {
+      "origem": "et-01",
+      "destino": "et-02",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-02",
+      "destino": "et-03",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-03",
+      "destino": "et-04",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-04",
+      "destino": "et-05",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-05",
+      "destino": "et-06",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-06",
+      "destino": "et-07",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-07",
+      "destino": "et-08",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-08",
+      "destino": "et-09",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-09",
+      "destino": "et-10",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-10",
+      "destino": "et-11",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-11",
+      "destino": "et-12",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-12",
+      "destino": "et-13",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-13",
+      "destino": "et-14",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-14",
+      "destino": "et-15",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-15",
+      "destino": "et-16",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-16",
+      "destino": "et-17",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-17",
+      "destino": "et-18",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-18",
+      "destino": "et-19",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-19",
+      "destino": "et-20",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-20",
+      "destino": "et-21",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-21",
+      "destino": "et-22",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-22",
+      "destino": "et-23",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-23",
+      "destino": "et-24",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-24",
+      "destino": "et-25",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-25",
+      "destino": "et-26",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-26",
+      "destino": "et-27",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-27",
+      "destino": "et-28",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-28",
+      "destino": "et-29",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-29",
+      "destino": "et-30",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-30",
+      "destino": "et-31",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-31",
+      "destino": "et-32",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-32",
+      "destino": "et-33",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-33",
+      "destino": "et-34",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-34",
+      "destino": "et-35",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-35",
+      "destino": "et-36",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-36",
+      "destino": "et-37",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-37",
+      "destino": "et-38",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-38",
+      "destino": "et-39",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-39",
+      "destino": "et-40",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-40",
+      "destino": "et-41",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-41",
+      "destino": "et-42",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-42",
+      "destino": "et-43",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-43",
+      "destino": "et-44",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-44",
+      "destino": "et-45",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-45",
+      "destino": "et-46",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-46",
+      "destino": "et-47",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-47",
+      "destino": "et-48",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-48",
+      "destino": "et-49",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-49",
+      "destino": "et-50",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-50",
+      "destino": "et-51",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    },
+    {
+      "origem": "et-51",
+      "destino": "et-52",
+      "tipoFluxo": "materia_prima",
+      "produto": "G5S-FLUXO MUSSARELA"
+    }
+  ]
+}
