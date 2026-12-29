@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "portal_url": "https://sdadigital.agricultura.gov.br/",
+  "url_filter_hint": "agricultura.gov.br",
+  "default_timeout_ms": 5000,
+  "safety": {
+    "never_auto_login": true,
+    "never_auto_submit": true,
+    "note": "Os seletores abaixo são pontos de entrada configuráveis. Substitua-os pelos seletores CSS ou XPath (prefixo 'xpath=') reais inspecionados na tela do SDA Digital."
+  },
+  "fields": {
+    "estabelecimento.razao_social": {
+      "label": "Razão Social do Estabelecimento",
+      "field_type": "input",
+      "optional": true,
+      "selectors": [
+        "input[name*='razao' i]",
+        "input[id*='razao' i]",
+        "input[aria-label*='Razão Social' i]"
+      ]
+    },
+    "estabelecimento.cnpj": {
+      "label": "CNPJ do Estabelecimento",
+      "field_type": "input",
+      "optional": true,
+      "selectors": [
+        "input[name*='cnpj' i]",
+        "input[id*='cnpj' i]",
+        "input[aria-label*='CNPJ' i]"
+      ]
+    },
+    "estabelecimento.responsavel_tecnico": {
+      "label": "Responsável Técnico",
+      "field_type": "input",
+      "optional": true,
+      "selectors": [
+        "input[name*='responsavel' i]",
+        "input[id*='responsavel' i]",
+        "input[aria-label*='Responsável Técnico' i]"
+      ]
+    },
+    "produto.nome": {
+      "label": "Nome do Produto / Linha",
+      "field_type": "input",
+      "optional": true,
+      "selectors": [
+        "input[name*='produto' i]",
+        "input[id*='produto' i]",
+        "input[aria-label*='Produto' i]"
+      ]
+    },
+    "produto.descricao_fluxo": {
+      "label": "Descrição do Fluxo de Processo",
+      "field_type": "textarea",
+      "optional": false,
+      "selectors": [
+        "textarea[name*='fluxo' i]",
+        "textarea[id*='fluxo' i]",
+        "textarea[name*='processo' i]",
+        "textarea[aria-label*='Descrição do Fluxo' i]",
+        "[contenteditable='true'][aria-label*='Fluxo' i]"
+      ]
+    },
+    "produto.relacao_equipamentos": {
+      "label": "Relação de Equipamentos",
+      "field_type": "textarea",
+      "optional": true,
+      "selectors": [
+        "textarea[name*='equipamento' i]",
+        "textarea[id*='equipamento' i]",
+        "textarea[aria-label*='Equipamento' i]"
+      ]
+    }
+  }
+}

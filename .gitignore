@@ -13,7 +13,7 @@ frontend/dist/
 archive/
 
 # Runtime local data
-data/
+/data/
 *.db
 *.sqlite3
 
