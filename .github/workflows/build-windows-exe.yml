@@ -40,19 +40,22 @@ jobs:
         working-directory: backend
         run: pytest -v
 
-      - name: Build G5S-SOFTWARE.exe with PyInstaller
+      - name: Build G5S-SOFTWARE.exe (Native Desktop Window) with PyInstaller
         shell: pwsh
         run: |
           pyinstaller `
             --noconfirm `
             --clean `
             --onefile `
+            --windowed `
             --name "G5S-SOFTWARE" `
             --paths "backend" `
             --add-data "frontend\dist;frontend_dist" `
             --add-data "backend\app\data;app\data" `
             --collect-all "docx" `
             --collect-all "openpyxl" `
+            --collect-all "webview" `
+            --hidden-import "clr" `
             --hidden-import "uvicorn.logging" `
             --hidden-import "uvicorn.loops" `
             --hidden-import "uvicorn.loops.auto" `

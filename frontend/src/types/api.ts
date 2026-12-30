@@ -274,3 +274,36 @@ export interface SdaFillResult {
   logs: SdaLogEntry[];
 }
 
+// Shared external template file settings
+export interface AppSettingsOut {
+  configured: boolean;
+  template_file_path: string;
+  auto_sync_on_startup: boolean;
+  last_synced_mtime: number;
+  last_synced_at: string;
+  file_exists: boolean;
+  file_name: string;
+  current_file_mtime: number;
+  needs_sync: boolean;
+  error: string;
+}
+
+export interface SetTemplateResponse {
+  settings: AppSettingsOut;
+  import_result: SpreadsheetImportResult | null;
+}
+
+export interface BrowseDialogResponse {
+  selected_path: string;
+  cancelled: boolean;
+  supported: boolean;
+  message: string;
+}
+
+export interface ExportTemplateResponse {
+  saved_path: string;
+  total_exported: number;
+  settings: AppSettingsOut;
+}
+
+

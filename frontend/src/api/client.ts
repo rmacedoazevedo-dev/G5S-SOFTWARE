@@ -1,7 +1,10 @@
 import type {
+  AppSettingsOut,
+  BrowseDialogResponse,
   DocxExportRequest,
   Equipment,
   EquipmentPayload,
+  ExportTemplateResponse,
   MemorialMatchRequest,
   MemorialMatchResponse,
   ParsedFlowResponse,
@@ -9,6 +12,7 @@ import type {
   SdaFillResult,
   SdaSelectorsConfig,
   SdaSessionStatus,
+  SetTemplateResponse,
   SpreadsheetImportResult,
 } from '../types/api';
 
@@ -37,6 +41,49 @@ async function handleResponse<T>(res: Response): Promise<T> {
 }
 
 export const api = {
+  async getSettings(): Promise<AppSettingsOut> {
+    const res = await fetch('/api/settings');
+    return handleResponse<AppSettingsOut>(res);
+  },
+
+  async browseTemplateFile(mode: 'open' | 'save'): Promise<BrowseDialogResponse> {
+    const res = await fetch('/api/settings/template/browse', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ mode }),
+    });
+    return handleResponse<BrowseDialogResponse>(res);
+  },
+
+  async setTemplateFile(payload: {
+    template_file_path: string;
+    create_if_missing?: boolean;
+    sync_now?: boolean;
+    auto_sync_on_startup?: boolean;
+  }): Promise<SetTemplateResponse> {
+    const res = await fetch('/api/settings/template', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    return handleResponse<SetTemplateResponse>(res);
+  },
+
+  async syncTemplateNow(): Promise<SetTemplateResponse> {
+    const res = await fetch('/api/settings/template/sync', { method: 'POST' });
+    return handleResponse<SetTemplateResponse>(res);
+  },
+
+  async exportTemplateFile(): Promise<ExportTemplateResponse> {
+    const res = await fetch('/api/settings/template/export', { method: 'POST' });
+    return handleResponse<ExportTemplateResponse>(res);
+  },
+
+  async skipInitialSetup(): Promise<AppSettingsOut> {
+    const res = await fetch('/api/settings/skip', { method: 'POST' });
+    return handleResponse<AppSettingsOut>(res);
+  },
+
   async listEquipments(q = '', categoria = ''): Promise<Equipment[]> {
     const params = new URLSearchParams();
     if (q.trim()) params.set('q', q.trim());

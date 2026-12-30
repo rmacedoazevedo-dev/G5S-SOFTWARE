@@ -22,6 +22,7 @@ DATA_DIR.mkdir(parents=True, exist_ok=True)
 
 DB_PATH = Path(os.getenv("G5S_DB_PATH", str(DATA_DIR / "g5s_local.db")))
 DATABASE_URL = f"sqlite:///{DB_PATH}"
+SETTINGS_PATH = Path(os.getenv("G5S_SETTINGS_PATH", str(DATA_DIR / "g5s_settings.json")))
 
 BUNDLED_SELECTORS_PATH = APP_DIR / "data" / "sda_selectors.json"
 G5S_LOGO_WHITE_PATH = APP_DIR / "data" / "templates" / "g5s-logo-white.png"

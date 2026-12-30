@@ -1,13 +1,15 @@
-"""Standalone desktop launcher for G5S-SOFTWARE (works both via Python and PyInstaller .exe)."""
+"""Standalone native desktop launcher for G5S-SOFTWARE (PyWebView + embedded FastAPI)."""
 
 import socket
 import threading
 import time
+import urllib.request
 import webbrowser
 
 import uvicorn
 
 from app.main import app
+from app.services.settings_service import set_active_webview_window
 
 
 def _find_free_port(preferred: int = 8000) -> int:
@@ -21,26 +23,67 @@ def _find_free_port(preferred: int = 8000) -> int:
     return 0
 
 
-def _open_browser_when_ready(url: str) -> None:
-    time.sleep(1.3)
-    try:
-        webbrowser.open(url)
-    except Exception:  # noqa: BLE001
-        pass
+def _wait_for_server(url: str, timeout_s: float = 12.0) -> bool:
+    deadline = time.time() + timeout_s
+    health_url = f"{url}/api/health"
+    while time.time() < deadline:
+        try:
+            with urllib.request.urlopen(health_url, timeout=1.0) as resp:
+                if resp.status == 200:
+                    return True
+        except Exception:  # noqa: BLE001
+            time.sleep(0.15)
+    return False
+
+
+def _run_uvicorn(port: int) -> None:
+    # Avoid configure_logging crash under PyInstaller --windowed where sys.stdout may be None
+    uvicorn.run(
+        app,
+        host="127.0.0.1",
+        port=port,
+        log_level="warning",
+        log_config=None,
+    )
 
 
 def main() -> None:
     port = _find_free_port(8000)
     url = f"http://127.0.0.1:{port}"
-    print("=" * 64)
-    print("  G5S-SOFTWARE — Automação de Fluxos & SDA Digital")
-    print(f"  Abrindo no navegador: {url}")
-    print("  Mantenha esta janela aberta enquanto utiliza o sistema.")
-    print("  Pressione CTRL+C ou feche a janela para encerrar.")
-    print("=" * 64)
 
-    threading.Thread(target=_open_browser_when_ready, args=(url,), daemon=True).start()
-    uvicorn.run(app, host="127.0.0.1", port=port, log_level="info")
+    server_thread = threading.Thread(target=_run_uvicorn, args=(port,), daemon=True)
+    server_thread.start()
+    _wait_for_server(url)
+
+    # Prefer native desktop window via PyWebView (Microsoft Edge WebView2 on Windows)
+    try:
+        import webview
+
+        window = webview.create_window(
+            title="G5S-SOFTWARE — Automação de Fluxos & SDA Digital",
+            url=url,
+            width=1360,
+            height=840,
+            min_size=(1024, 680),
+            text_select=True,
+        )
+        set_active_webview_window(window)
+        webview.start(debug=False)
+        return
+    except Exception:  # noqa: BLE001
+        pass
+
+    # Fallback: open in default system browser if WebView2 / PyWebView is unavailable
+    try:
+        webbrowser.open(url)
+    except Exception:  # noqa: BLE001
+        pass
+
+    try:
+        while server_thread.is_alive():
+            time.sleep(0.5)
+    except KeyboardInterrupt:
+        pass
 
 
 if __name__ == "__main__":
